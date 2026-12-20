@@ -1,8 +1,34 @@
 # Data Analytics Projects
 
-A collection of my data analytics projects, showcasing practical work in data cleaning, data analysis, SQL, Excel, reporting, KPI tracking, and dashboard development.
+A collection of my data analytics projects, demonstrating practical skills in data analysis, data cleaning, SQL, Excel, Power BI, Tableau, KPI tracking, reporting, and dashboard development.
 
-## 1. Healthcare Patient Analysis – End-to-End Business Case
+## 1. E-commerce Sales Analysis Dashboard
+
+**Overview:** Analysed 51,325 e-commerce sales records from 2011 to 2014 to understand sales and profit trends, customer segments, product performance, and regional results.
+
+**What I worked on:**
+- Analysed sales and profit trends across the business.
+- Built a three-page Power BI dashboard: Executive Overview, Sales Analysis, and Product & Customer Insights.
+- Used SQL to examine category-wise, region-wise, and customer-wise sales and profitability.
+- Explored monthly trends, market performance, top 10 products, and top 10 customers using filters and slicers.
+- Prepared business recommendations covering discount control, product focus, and seasonal sales strategy.
+
+**Key KPIs:**
+- Total Sales: $12.65M
+- Total Profit: $1.47M
+- Total Orders: 51,325
+- Average Order Discount: 14.2%
+
+**Key insights:**
+- The Consumer segment contributed 46.5% of sales.
+- Technology was the most profitable product category.
+- APAC recorded the highest market performance in the analysis.
+
+**Tools:** Excel, SQL, Power BI
+
+---
+
+## 2. Healthcare Patient Analysis – End-to-End Business Case
 
 **Overview:** Analysed 17,498 patient records from 2023–2025 to explore patient admissions, treatment costs, diagnoses, department performance, and length-of-stay trends.
 
@@ -30,7 +56,7 @@ A collection of my data analytics projects, showcasing practical work in data cl
 
 ---
 
-## 2. IPL Analytics Dashboard
+## 3. IPL Analytics Dashboard
 
 **Overview:** Analysed IPL match and player performance data to explore batting, bowling, team performance, and match outcomes.
 
@@ -43,9 +69,9 @@ A collection of my data analytics projects, showcasing practical work in data cl
 
 ---
 
-## 3. E-commerce Sales Analysis – Superstore Dataset
+## 4. Superstore Sales Analysis
 
-**Overview:** Analysed Superstore e-commerce/retail sales data to understand sales, profit, customer segments, product categories, and regional performance.
+**Overview:** Analysed Superstore sales data to understand sales, profit, customer segments, product categories, and regional performance.
 
 **What I worked on:**
 - Explored sales and profitability trends.
@@ -58,7 +84,7 @@ A collection of my data analytics projects, showcasing practical work in data cl
 
 ## Skills Demonstrated
 
-Data Analysis · Data Cleaning · Data Transformation · Exploratory Data Analysis · SQL · Excel · KPI Tracking · Reporting · Data Visualisation · Dashboard Development
+Data Analysis · Data Cleaning · Data Transformation · Exploratory Data Analysis · SQL · Excel · Power BI · Tableau · KPI Tracking · Reporting · Data Visualisation · Dashboard Development
 
 ---
 
