@@ -43,9 +43,9 @@ A collection of my data analytics projects, showcasing practical work in data cl
 
 ---
 
-## 3. Superstore Sales Analysis
+## 3. E-commerce Sales Analysis – Superstore Dataset
 
-**Overview:** Analysed Superstore sales data to understand sales, profit, customer segments, product categories, and regional performance.
+**Overview:** Analysed Superstore e-commerce/retail sales data to understand sales, profit, customer segments, product categories, and regional performance.
 
 **What I worked on:**
 - Explored sales and profitability trends.
