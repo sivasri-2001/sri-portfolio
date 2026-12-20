@@ -91,3 +91,7 @@ Data Analysis · Data Cleaning · Data Transformation · Exploratory Data Analys
 ## Tableau Public
 
 [Visit my Tableau Public profile](https://public.tableau.com/app/profile/sri.p5888/vizzes)
+
+## Connect
+
+[LinkedIn – Sivasrinithi J](https://www.linkedin.com/in/siva-srinithi-j-29a530388)
